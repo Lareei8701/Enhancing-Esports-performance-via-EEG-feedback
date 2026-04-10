@@ -1,0 +1,434 @@
+{
+  "description": "Processed EEG dataset from eSports Sensors Dataset",
+  "source": "eSports_Sensors_Dataset-master",
+  "total_sessions": 34,
+  "features": {
+    "band_power": [
+      "time",
+      "AF3/theta",
+      "AF3/alpha",
+      "AF3/betaL",
+      "AF3/betaH",
+      "AF3/gamma",
+      "T7/theta",
+      "T7/alpha",
+      "T7/betaL",
+      "T7/betaH",
+      "T7/gamma",
+      "Pz/theta",
+      "Pz/alpha",
+      "Pz/betaL",
+      "Pz/betaH",
+      "Pz/gamma",
+      "T8/theta",
+      "T8/alpha",
+      "T8/betaL",
+      "T8/betaH",
+      "T8/gamma",
+      "AF4/theta",
+      "AF4/alpha",
+      "AF4/betaL",
+      "AF4/betaH",
+      "AF4/gamma"
+    ],
+    "metrics": [
+      "time",
+      "Engagement",
+      "Excitement",
+      "Stress",
+      "Relaxation",
+      "Interest",
+      "Focus"
+    ]
+  },
+  "players": [
+    {
+      "player_id": 0,
+      "team": "amateurs",
+      "hours_played": 336,
+      "best_rank_achieved": "gold",
+      "rank_season_9": "gold",
+      "dominant_hand": "right"
+    },
+    {
+      "player_id": 1,
+      "team": "amateurs",
+      "hours_played": 1200,
+      "best_rank_achieved": "gold",
+      "rank_season_9": "gold",
+      "dominant_hand": "right"
+    },
+    {
+      "player_id": 2,
+      "team": "amateurs",
+      "hours_played": 1000,
+      "best_rank_achieved": "platinum",
+      "rank_season_9": "platinum",
+      "dominant_hand": "right"
+    },
+    {
+      "player_id": 3,
+      "team": "amateurs",
+      "hours_played": 400,
+      "best_rank_achieved": "no_rank",
+      "rank_season_9": "no_rank",
+      "dominant_hand": "right"
+    },
+    {
+      "player_id": 4,
+      "team": "amateurs",
+      "hours_played": 415,
+      "best_rank_achieved": "gold",
+      "rank_season_9": "gold",
+      "dominant_hand": "right"
+    },
+    {
+      "player_id": 0,
+      "team": "pros",
+      "hours_played": 5000,
+      "best_rank_achieved": "diamond",
+      "rank_season_9": "diamond",
+      "dominant_hand": "left"
+    },
+    {
+      "player_id": 1,
+      "team": "pros",
+      "hours_played": 6000,
+      "best_rank_achieved": "diamond",
+      "rank_season_9": "diamond",
+      "dominant_hand": "right"
+    },
+    {
+      "player_id": 2,
+      "team": "pros",
+      "hours_played": 5000,
+      "best_rank_achieved": "diamond",
+      "rank_season_9": "diamond",
+      "dominant_hand": "right"
+    },
+    {
+      "player_id": 3,
+      "team": "pros",
+      "hours_played": 10000,
+      "best_rank_achieved": "master",
+      "rank_season_9": "master",
+      "dominant_hand": "right"
+    },
+    {
+      "player_id": 4,
+      "team": "pros",
+      "hours_played": 7000,
+      "best_rank_achieved": "diamond",
+      "rank_season_9": "diamond",
+      "dominant_hand": "right"
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "match_0_player_1",
+      "match_id": 0,
+      "player_id": 1,
+      "team": "amateurs",
+      "band_power_rows": 957,
+      "metrics_rows": 949,
+      "duration_seconds": 956.0
+    },
+    {
+      "session_id": "match_10_player_3",
+      "match_id": 10,
+      "player_id": 3,
+      "team": "pros",
+      "band_power_rows": 266,
+      "metrics_rows": 251,
+      "duration_seconds": 265.0
+    },
+    {
+      "session_id": "match_10_player_4",
+      "match_id": 10,
+      "player_id": 4,
+      "team": "pros",
+      "band_power_rows": 236,
+      "metrics_rows": 220,
+      "duration_seconds": 235.0
+    },
+    {
+      "session_id": "match_11_player_1",
+      "match_id": 11,
+      "player_id": 1,
+      "team": "amateurs",
+      "band_power_rows": 2074,
+      "metrics_rows": 2066,
+      "duration_seconds": 2073.0
+    },
+    {
+      "session_id": "match_11_player_2",
+      "match_id": 11,
+      "player_id": 2,
+      "team": "amateurs",
+      "band_power_rows": 2074,
+      "metrics_rows": 2063,
+      "duration_seconds": 2073.0
+    },
+    {
+      "session_id": "match_11_player_3",
+      "match_id": 11,
+      "player_id": 3,
+      "team": "amateurs",
+      "band_power_rows": 2314,
+      "metrics_rows": 2304,
+      "duration_seconds": 2313.0
+    },
+    {
+      "session_id": "match_11_player_4",
+      "match_id": 11,
+      "player_id": 4,
+      "team": "amateurs",
+      "band_power_rows": 2074,
+      "metrics_rows": 2067,
+      "duration_seconds": 2073.0
+    },
+    {
+      "session_id": "match_12_player_1",
+      "match_id": 12,
+      "player_id": 1,
+      "team": "amateurs",
+      "band_power_rows": 675,
+      "metrics_rows": 660,
+      "duration_seconds": 674.0
+    },
+    {
+      "session_id": "match_12_player_2",
+      "match_id": 12,
+      "player_id": 2,
+      "team": "amateurs",
+      "band_power_rows": 675,
+      "metrics_rows": 670,
+      "duration_seconds": 674.0
+    },
+    {
+      "session_id": "match_12_player_3",
+      "match_id": 12,
+      "player_id": 3,
+      "team": "amateurs",
+      "band_power_rows": 907,
+      "metrics_rows": 897,
+      "duration_seconds": 906.0
+    },
+    {
+      "session_id": "match_12_player_4",
+      "match_id": 12,
+      "player_id": 4,
+      "team": "amateurs",
+      "band_power_rows": 675,
+      "metrics_rows": 670,
+      "duration_seconds": 674.0
+    },
+    {
+      "session_id": "match_13_player_1",
+      "match_id": 13,
+      "player_id": 1,
+      "team": "amateurs",
+      "band_power_rows": 1957,
+      "metrics_rows": 1953,
+      "duration_seconds": 1956.0
+    },
+    {
+      "session_id": "match_13_player_2",
+      "match_id": 13,
+      "player_id": 2,
+      "team": "amateurs",
+      "band_power_rows": 1957,
+      "metrics_rows": 1952,
+      "duration_seconds": 1956.0
+    },
+    {
+      "session_id": "match_13_player_3",
+      "match_id": 13,
+      "player_id": 3,
+      "team": "amateurs",
+      "band_power_rows": 2091,
+      "metrics_rows": 2077,
+      "duration_seconds": 2090.0
+    },
+    {
+      "session_id": "match_13_player_4",
+      "match_id": 13,
+      "player_id": 4,
+      "team": "amateurs",
+      "band_power_rows": 1957,
+      "metrics_rows": 1953,
+      "duration_seconds": 1956.0
+    },
+    {
+      "session_id": "match_14_player_1",
+      "match_id": 14,
+      "player_id": 1,
+      "team": "pros",
+      "band_power_rows": 1512,
+      "metrics_rows": 1498,
+      "duration_seconds": 1511.0
+    },
+    {
+      "session_id": "match_14_player_2",
+      "match_id": 14,
+      "player_id": 2,
+      "team": "pros",
+      "band_power_rows": 1512,
+      "metrics_rows": 1504,
+      "duration_seconds": 1511.0
+    },
+    {
+      "session_id": "match_14_player_4",
+      "match_id": 14,
+      "player_id": 4,
+      "team": "pros",
+      "band_power_rows": 1481,
+      "metrics_rows": 1477,
+      "duration_seconds": 1480.0
+    },
+    {
+      "session_id": "match_18_player_1",
+      "match_id": 18,
+      "player_id": 1,
+      "team": "amateurs",
+      "band_power_rows": 2342,
+      "metrics_rows": 2332,
+      "duration_seconds": 2341.0
+    },
+    {
+      "session_id": "match_18_player_2",
+      "match_id": 18,
+      "player_id": 2,
+      "team": "amateurs",
+      "band_power_rows": 2342,
+      "metrics_rows": 2327,
+      "duration_seconds": 2341.0
+    },
+    {
+      "session_id": "match_19_player_1",
+      "match_id": 19,
+      "player_id": 1,
+      "team": "amateurs",
+      "band_power_rows": 1043,
+      "metrics_rows": 1034,
+      "duration_seconds": 1042.0
+    },
+    {
+      "session_id": "match_19_player_2",
+      "match_id": 19,
+      "player_id": 2,
+      "team": "amateurs",
+      "band_power_rows": 1043,
+      "metrics_rows": 1034,
+      "duration_seconds": 1042.0
+    },
+    {
+      "session_id": "match_1_player_1",
+      "match_id": 1,
+      "player_id": 1,
+      "team": "amateurs",
+      "band_power_rows": 1532,
+      "metrics_rows": 1517,
+      "duration_seconds": 1531.0
+    },
+    {
+      "session_id": "match_20_player_1",
+      "match_id": 20,
+      "player_id": 1,
+      "team": "amateurs",
+      "band_power_rows": 1410,
+      "metrics_rows": 1393,
+      "duration_seconds": 1409.0
+    },
+    {
+      "session_id": "match_20_player_2",
+      "match_id": 20,
+      "player_id": 2,
+      "team": "amateurs",
+      "band_power_rows": 1410,
+      "metrics_rows": 1405,
+      "duration_seconds": 1409.0
+    },
+    {
+      "session_id": "match_21_player_1",
+      "match_id": 21,
+      "player_id": 1,
+      "team": "amateurs",
+      "band_power_rows": 1019,
+      "metrics_rows": 1014,
+      "duration_seconds": 1018.0
+    },
+    {
+      "session_id": "match_21_player_2",
+      "match_id": 21,
+      "player_id": 2,
+      "team": "amateurs",
+      "band_power_rows": 1019,
+      "metrics_rows": 1015,
+      "duration_seconds": 1018.0
+    },
+    {
+      "session_id": "match_21_player_3",
+      "match_id": 21,
+      "player_id": 3,
+      "team": "amateurs",
+      "band_power_rows": 1019,
+      "metrics_rows": 1009,
+      "duration_seconds": 1018.0
+    },
+    {
+      "session_id": "match_2_player_1",
+      "match_id": 2,
+      "player_id": 1,
+      "team": "amateurs",
+      "band_power_rows": 1072,
+      "metrics_rows": 1059,
+      "duration_seconds": 1071.0
+    },
+    {
+      "session_id": "match_3_player_1",
+      "match_id": 3,
+      "player_id": 1,
+      "team": "amateurs",
+      "band_power_rows": 1592,
+      "metrics_rows": 1588,
+      "duration_seconds": 1591.0
+    },
+    {
+      "session_id": "match_8_player_3",
+      "match_id": 8,
+      "player_id": 3,
+      "team": "pros",
+      "band_power_rows": 1523,
+      "metrics_rows": 1518,
+      "duration_seconds": 1522.0
+    },
+    {
+      "session_id": "match_8_player_4",
+      "match_id": 8,
+      "player_id": 4,
+      "team": "pros",
+      "band_power_rows": 1523,
+      "metrics_rows": 1518,
+      "duration_seconds": 1522.0
+    },
+    {
+      "session_id": "match_9_player_3",
+      "match_id": 9,
+      "player_id": 3,
+      "team": "pros",
+      "band_power_rows": 1019,
+      "metrics_rows": 1017,
+      "duration_seconds": 1018.0
+    },
+    {
+      "session_id": "match_9_player_4",
+      "match_id": 9,
+      "player_id": 4,
+      "team": "pros",
+      "band_power_rows": 1019,
+      "metrics_rows": 1002,
+      "duration_seconds": 1018.0
+    }
+  ]
+}

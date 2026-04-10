@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+.DS_Store
+
+# CatBoost auto-generated training logs
+catboost_info/
+
+# Raw source dataset (large, not needed after processing)
+data/
+
+# Model outputs (reproducible from scripts)
+model_output/
+model_output_advanced/
+model_output_comparison/
+!model_output_comparison/
+model_output_comparison/*
+!model_output_comparison/selected_model_focus.joblib
+.mplconfig/
