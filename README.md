@@ -24,9 +24,6 @@ python3 compare_models.py
 # 3) Launch the Streamlit player dashboard
 streamlit run app.py
 
-# 4) Generate final PDF report
-python3 generate_xgboost_report.py
-```
 
 ## Main Files
 
@@ -34,7 +31,6 @@ python3 generate_xgboost_report.py
 - `compare_models.py`: cross-subject evaluation and model artifact generation.
 - `player_analysis.py`: reusable player-level inference and status logic.
 - `app.py`: Streamlit dashboard for player focus analysis.
-- `generate_xgboost_report.py`: PDF report based on computed results only.
 - `eeg_data/`: processed EEG sessions and metadata.
 
 ## Outputs
